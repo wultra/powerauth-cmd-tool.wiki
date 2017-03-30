@@ -182,6 +182,6 @@ usage: java -jar powerauth-java-cmd.jar
 
 If you are using HTTPS, make sure you are using valid SSL certificate or that you use "-i" option.
 
-# License
+## License
 
 All sources are licensed using Apache 2.0 license, you can use them with no restriction. If you are using PowerAuth 2.0, please let us know. We will be happy to share and promote your project.
