@@ -8,7 +8,7 @@ You can download the latest `powerauth-java-cmd.jar` at the releases page:
 
 ## Installing Bouncy Castle
 
-Before you can start the utility, you need to register Bouncy Castle JCE provider in your JRE. You can do so by:
+Before you can run the utility from the command-line, you need to register [Bouncy Castle](https://www.bouncycastle.org/) JCE provider in your JRE. You can do so by:
 
 1. Copying [`bcprov-jdk15on-1.56`](https://mvnrepository.com/artifact/org.bouncycastle/bcprov-jdk15on/1.56) to your `${JDK_HOME}/jre/lib/ext` folder.
 2. Adding a following record to your `${JDK_HOME}/jre/lib/security/java.security`:
