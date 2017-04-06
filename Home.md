@@ -6,6 +6,36 @@ You can download the latest `powerauth-java-cmd.jar` at the releases page:
 
 - https://github.com/lime-company/lime-security-powerauth-cmd/releases
 
+## Installing Bouncy Castle
+
+Before you can start the utility, you need to register Bouncy Castle JCE provider in your JRE. You can do so by:
+
+1. Copying [`bcprov-jdk15on-1.56`](https://mvnrepository.com/artifact/org.bouncycastle/bcprov-jdk15on/1.56) to your `${JDK_HOME}/jre/lib/ext` folder.
+2. Adding a following record to your `${JDK_HOME}/jre/lib/security/java.security`:
+
+```sh
+security.provider.N=org.bouncycastle.jce.provider.BouncyCastleProvider
+```
+
+... where `N` should be replaced according to your file content. Usually, there are multiple `security.provider.X` records in the file, you should chose the next in order number as `N`, for example:
+
+```sh
+#
+# List of providers and their preference orders (see above):
+#
+security.provider.1=sun.security.provider.Sun
+security.provider.2=sun.security.rsa.SunRsaSign
+security.provider.3=sun.security.ec.SunEC
+security.provider.4=com.sun.net.ssl.internal.ssl.Provider
+security.provider.5=com.sun.crypto.provider.SunJCE
+security.provider.6=sun.security.jgss.SunProvider
+security.provider.7=com.sun.security.sasl.Provider
+security.provider.8=org.jcp.xml.dsig.internal.dom.XMLDSigRI
+security.provider.9=sun.security.smartcardio.SunPCSC
+security.provider.10=apple.security.AppleProvider
+security.provider.11=org.bouncycastle.jce.provider.BouncyCastleProvider
+```
+
 ## PowerAuth 2.0 Client Config File
 
 _Note: You must create this file before you can use the utility. Obtain the information from the PowerAuth 2.0 Admin interface._
