@@ -147,6 +147,22 @@ Uses the `sign` method to compute a signature for given data using an activatio
 
 _Note: If a `--password` option is not provided, this method requires interactive console input of the password, in order to unlock the knowledge related signature key._
 
+In case you are validating signature on requests that require authenticated session, use `--http-header` option:
+
+```bash
+java -jar powerauth-java-cmd.jar \
+    --url "http://localhost:8080/powerauth-restful-server/pa/signature/validate" \
+    --status-file "/tmp/pa_status.json" \
+    --config-file "/tmp/pamk.json" \
+    --method "sign" \
+    --http-method "POST" \
+    --http-header Cookie="JSESSIONID=D0A047F9E8A9928386A5B34AB6343C30"
+    --endpoint "/pa/signature/validate" \
+    --signature-type "possession_knowledge" \
+    --data-file "/tmp/request.json" \
+    --password "1234"
+```
+
 ### Unlock the secure vault
 
 Use this method to test secure vault unlocking.
@@ -171,39 +187,41 @@ PowerAuth 2.0 Reference Client is called as any Java application that is package
 
 ```
 usage: java -jar powerauth-java-cmd.jar
- -a,--activation-code <arg>   In case a specified method is 'prepare',
-                              this field contains the activation key (a
-                              concatenation of a short activation ID and
-                              activation OTP).
- -c,--config-file <arg>       Specifies a path to the config file with
-                              Base64 encoded server master public key,
-                              application ID and application secret.
- -d,--data-file <arg>         In case a specified method is 'sign', this
-                              field specifies a file with the input data
-                              to be signed and verified with the server,
-                              as specified in PowerAuth signature process.
- -e,--endpoint <arg>          In case a specified method is 'sign', this
-                              field specifies a URI identifier, as
-                              specified in PowerAuth signature process.
- -h,--help                    Print this help manual.
- -i,--invalidSsl              Client may accept invalid SSL certificate in
-                              HTTPS communication.
- -l,--signature-type <arg>    In case a specified method is 'sign', this
-                              field specifies a signature type, as
-                              specified in PowerAuth signature process.
- -m,--method <arg>            What API method to call, available names are
-                              'prepare', 'status', 'remove', 'sign' and
-                              'unlock',
- -p,--password <arg>          Password used for a knowledge related key
-                              encryption. If not specified, an interactive
-                              input is required.
- -s,--status-file <arg>       Path to the file with the activation status,
-                              serving as the data persistence.
- -t,--http-method <arg>       In case a specified method is 'sign', this
-                              field specifies a HTTP method, as specified
-                              in PowerAuth signature process.
- -u,--url <arg>               Base URL of the PowerAuth 2.0 Standard
-                              RESTful API.
+ -a,--activation-code <arg>     In case a specified method is 'prepare',
+                                this field contains the activation key (a
+                                concatenation of a short activation ID and
+                                activation OTP).
+ -c,--config-file <arg>         Specifies a path to the config file with
+                                Base64 encoded server master public key,
+                                application ID and application secret.
+ -d,--data-file <arg>           In case a specified method is 'sign', this
+                                field specifies a file with the input data
+                                to be signed and verified with the server,
+                                as specified in PowerAuth signature
+                                process.
+ -e,--endpoint <arg>            In case a specified method is 'sign', this
+                                field specifies a URI identifier, as
+                                specified in PowerAuth signature process.
+ -h,--help                      Print this help manual.
+ -H,--http-header <key=value>   Use provided HTTP header for communication
+ -i,--invalidSsl                Client may accept invalid SSL certificate
+                                in HTTPS communication.
+ -l,--signature-type <arg>      In case a specified method is 'sign', this
+                                field specifies a signature type, as
+                                specified in PowerAuth signature process.
+ -m,--method <arg>              What API method to call, available names
+                                are 'prepare', 'status', 'remove', 'sign'
+                                and 'unlock',
+ -p,--password <arg>            Password used for a knowledge related key
+                                encryption. If not specified, an
+                                interactive input is required.
+ -s,--status-file <arg>         Path to the file with the activation
+                                status, serving as the data persistence.
+ -t,--http-method <arg>         In case a specified method is 'sign', this
+                                field specifies a HTTP method, as
+                                specified in PowerAuth signature process.
+ -u,--url <arg>                 Base URL of the PowerAuth 2.0 Standard
+                                RESTful API.
 ```
 
 ## Troubleshooting
