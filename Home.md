@@ -187,41 +187,35 @@ PowerAuth 2.0 Reference Client is called as any Java application that is package
 
 ```
 usage: java -jar powerauth-java-cmd.jar
- -a,--activation-code <arg>     In case a specified method is 'prepare',
-                                this field contains the activation key (a
-                                concatenation of a short activation ID and
-                                activation OTP).
- -c,--config-file <arg>         Specifies a path to the config file with
-                                Base64 encoded server master public key,
-                                application ID and application secret.
- -d,--data-file <arg>           In case a specified method is 'sign', this
-                                field specifies a file with the input data
-                                to be signed and verified with the server,
-                                as specified in PowerAuth signature
-                                process.
- -e,--endpoint <arg>            In case a specified method is 'sign', this
-                                field specifies a URI identifier, as
-                                specified in PowerAuth signature process.
- -h,--help                      Print this help manual.
- -H,--http-header <key=value>   Use provided HTTP header for communication
- -i,--invalidSsl                Client may accept invalid SSL certificate
-                                in HTTPS communication.
- -l,--signature-type <arg>      In case a specified method is 'sign', this
-                                field specifies a signature type, as
-                                specified in PowerAuth signature process.
- -m,--method <arg>              What API method to call, available names
-                                are 'prepare', 'status', 'remove', 'sign'
-                                and 'unlock',
- -p,--password <arg>            Password used for a knowledge related key
-                                encryption. If not specified, an
-                                interactive input is required.
- -s,--status-file <arg>         Path to the file with the activation
-                                status, serving as the data persistence.
- -t,--http-method <arg>         In case a specified method is 'sign', this
-                                field specifies a HTTP method, as
-                                specified in PowerAuth signature process.
- -u,--url <arg>                 Base URL of the PowerAuth 2.0 Standard
-                                RESTful API.
+-a,--activation-code <arg>          In case a specified method is 'prepare', this field contains
+                                    the activation key (a concatenation of a short activation ID
+                                    and activation OTP).
+-c,--config-file <arg>              Specifies a path to the config file with Base64 encoded server
+                                    master public key, application ID and application secret.
+-C,--custom-attributes-file <arg>   In case a specified method is 'create-custom', this field
+                                    specifies the path to the file with custom attributes.
+-d,--data-file <arg>                In case a specified method is 'sign', this field specifies a
+                                    file with the input data to be signed and verified with the
+                                    server, as specified in PowerAuth signature process.
+-e,--endpoint <arg>                 In case a specified method is 'sign', this field specifies a
+                                    URI identifier, as specified in PowerAuth signature process.
+-h,--help                           Print this help manual.
+-H,--http-header <key=value>        Use provided HTTP header for communication
+-I,--identity-file <arg>            In case a specified method is 'create-custom', this field
+                                    specifies the path to the file with identity attributes.
+-i,--invalidSsl                     Client may accept invalid SSL certificate in HTTPS
+                                    communication.
+-l,--signature-type <arg>           In case a specified method is 'sign', this field specifies a
+                                    signature type, as specified in PowerAuth signature process.
+-m,--method <arg>                   What API method to call, available names are 'prepare',
+                                    'status', 'remove', 'sign', 'unlock' and 'create-custom'.
+-p,--password <arg>                 Password used for a knowledge related key encryption. If not
+                                    specified, an interactive input is required.
+-s,--status-file <arg>              Path to the file with the activation status, serving as the
+                                    data persistence.
+-t,--http-method <arg>              In case a specified method is 'sign', this field specifies a
+                                    HTTP method, as specified in PowerAuth signature process.
+-u,--url <arg>                      Base URL of the PowerAuth 2.0 Standard RESTful API.
 ```
 
 ## Troubleshooting
