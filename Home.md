@@ -95,7 +95,7 @@ Uses the `prepare` method to activate a PowerAuth 2.0 Reference client by callin
 
 _Note: If a `--password` option is not provided, this method requires interactive console input of the password, in order to encrypt the knowledge related signature key._
 
-### Get activation status
+### Get Activation Status
 
 Use this method to obtain information about existing activation.
 
@@ -109,7 +109,7 @@ java -jar powerauth-java-cmd.jar \
 
 Uses the `status` method to get the activation status for the activation ID stored in the status file `/tmp/pa_status.json`, by calling the PowerAuth 2.0 Standard RESTful API endpoint `/pa/activation/status` hosted on root URL `http://localhost:8080/powerauth-restful-server`. Uses the master public key and application identifiers stored in the `/tmp/pamk.json` file.
 
-### Remove the activation
+### Remove the Activation
 
 Use to remove the activation on the server.
 
@@ -126,7 +126,7 @@ Uses the `remove` method to remove activation with an activation ID stored in th
 
 _Note: If a `--password` option is not provided, this method requires interactive console input of the password, in order to unlock the knowledge related signature key._
 
-### Validate the signature
+### Validate the Signature
 
 Use this method to send signer GET or POST requests to given URL with provided data.
 
@@ -163,7 +163,7 @@ java -jar powerauth-java-cmd.jar \
     --password "1234"
 ```
 
-### Unlock the secure vault
+### Unlock the Secure Vault
 
 Use this method to test secure vault unlocking.
 
@@ -209,7 +209,7 @@ There is a required format of both `identity.json` and `custom-attributes.json` 
 
 _Note: If a `--password` option is not provided, this method requires interactive console input of the password, in order to encrypt the knowledge related signature key._
 
-## Basic usage
+## Basic Usage
 
 PowerAuth 2.0 Reference Client is called as any Java application that is packaged as a JAR file and it uses following command-line arguments.
 
