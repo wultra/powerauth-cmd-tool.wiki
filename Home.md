@@ -181,6 +181,34 @@ Uses the `unlock` method to unlock the secure vault for an activation with activ
 
 _Note: If a `--password` option is not provided, this method requires interactive console input of the password, in order to unlock the knowledge related signature key._
 
+### Custom Attributes for Activation
+
+Use this method to create an activation using the custom attributes.
+
+```bash
+java -jar powerauth-java-cmd.jar \
+    --url "http://localhost:8080/powerauth-restful-server-spring/pa/activation/direct/create" \
+    --status-file "/tmp/pa_status.json" \
+    --config-file "/tmp/pamk.json" \
+    --method "create-custom" \
+    --identity-file "/tmp/identity.json" \
+    --custom-attributes-file "/tmp/custom-attributes.json" \
+    --password "1234"
+```
+
+Uses the `create-custom` method to activate a PowerAuth 2.0 Reference client by calling a custom activation endpoint `http://localhost:8080/powerauth-restful-server-spring/pa/activation/direct/create` with identity attributes stored in `/tmp/identity.json` file and custom activation attributes stored in `/tmp/custom-attributes.json` file. Reads and stores the client status from the `/tmp/pa_status.json` file. Uses master public key and application identifiers stored in the `/tmp/pamk.json` file. Stores the knowledge related derived key using a given password `1234`.
+
+There is a required format of both `identity.json` and `custom-attributes.json` files. The `custom-attributes.json` file may be any JSON file representing an object. The `identity.json` file must be a simple JSON object with identity attributes stored as string key-value, for example:
+
+```json
+{
+    "username": "johndoe01",
+    "password": "s3cR!7"
+}
+```
+
+_Note: If a `--password` option is not provided, this method requires interactive console input of the password, in order to encrypt the knowledge related signature key._
+
 ## Basic usage
 
 PowerAuth 2.0 Reference Client is called as any Java application that is packaged as a JAR file and it uses following command-line arguments.
