@@ -150,7 +150,8 @@ java -jar powerauth-java-cmd.jar \
     --config-file "/tmp/pamk.json" \
     --method "unlock" \
     --signature-type "possession_knowledge" \
-    --password "1234"
+    --password "1234" \
+    --vault-unlocked-reason "NOT_SPECIFIED"
 ```
 
 Uses the `unlock` method to unlock the secure vault for an activation with activation ID stored in the status file `/tmp/pa_status.json`, by calling the PowerAuth 2.0 Standard RESTful API endpoint `/pa/vault/unlock` hosted on root URL `http://localhost:8080/powerauth-restful-server`. Uses the master public key and application identifiers stored in the `/tmp/pamk.json` file. Unlocks the knowledge related signing key using `1234` as a password.
@@ -220,6 +221,7 @@ usage: java -jar powerauth-java-cmd.jar
 -t,--http-method <arg>              In case a specified method is 'sign', this field specifies a
                                     HTTP method, as specified in PowerAuth signature process.
 -u,--url <arg>                      Base URL of the PowerAuth 2.0 Standard RESTful API.
+-v,--vault-unlocked-reason <arg>    Reason why vault is being unlocked.
 ```
 
 ## Troubleshooting
