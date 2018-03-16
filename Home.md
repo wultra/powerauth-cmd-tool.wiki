@@ -216,12 +216,12 @@ usage: java -jar powerauth-java-cmd.jar
                                     'status', 'remove', 'sign', 'unlock' and 'create-custom'.
 -p,--password <arg>                 Password used for a knowledge related key encryption. If not
                                     specified, an interactive input is required.
+-r,--reason <arg>                   Reason why vault is being unlocked.
 -s,--status-file <arg>              Path to the file with the activation status, serving as the
                                     data persistence.
 -t,--http-method <arg>              In case a specified method is 'sign', this field specifies a
                                     HTTP method, as specified in PowerAuth signature process.
 -u,--url <arg>                      Base URL of the PowerAuth 2.0 Standard RESTful API.
--v,--vault-unlocked-reason <arg>    Reason why vault is being unlocked.
 ```
 
 ## Troubleshooting
