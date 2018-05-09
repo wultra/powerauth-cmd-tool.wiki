@@ -34,7 +34,7 @@ Client configuration file is required for the correct function of the command-li
 
 You must obtain the values for this file from the PowerAuth 2.0 Admin interface:
 
-[[/images/pa_admin_application_detail.png]]
+![PowerAuth Admin Preview](https://github.com/lime-company/powerauth-cmd-tool/wiki/images/pa_admin_application_detail.png)
 
 ## PowerAuth 2.0 Client Status File
 
