@@ -9,7 +9,7 @@ This brief document serves as a documentation of the reference PowerAuth 2.0 Cli
 
 You can download the latest `powerauth-java-cmd.jar` at the releases page:
 
-- https://github.com/lime-company/lime-security-powerauth-cmd/releases
+- https://github.com/lime-company/powerauth-cmd-tool/releases
 
 ## Installing Bouncy Castle
 
