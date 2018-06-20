@@ -191,6 +191,21 @@ There is a required format of both `identity.json` and `custom-attributes.json` 
 
 _Note: If a `--password` option is not provided, this method requires interactive console input of the password, in order to encrypt the knowledge related signature key._
 
+### Send encrypted data to server
+
+Use this method to send encrypted data to the server.
+
+```bash
+java -jar powerauth-java-cmd.jar \
+    --url "http://localhost:8080/powerauth-restful-server-spring/exchange" \
+    --config-file "config.json" \
+    --method "encrypt" \
+    --data-file "request.json"
+```
+
+Uses the `encrypt` method to encrypt data in `request.json` file using non-personalized end-to-end encryption.
+The encrypted data is sent to specified endpoint URL. The endpoint which receives encrypted data needs to decrypt the data using `PowerAuthNonPersonalizedEncryptor` and return encrypted response back to the client. The cmd line tool receives the encrypted response from server, decrypts it and prints it into the command line.
+
 ## Basic Usage
 
 PowerAuth 2.0 Reference Client is called as any Java application that is packaged as a JAR file and it uses following command-line arguments.
