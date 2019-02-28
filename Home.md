@@ -1,7 +1,8 @@
----
-layout: page
-title: PowerAuth Command-Line Tool Usage
----
+***
+**PowerAuth Command-Line Tool documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-cmd-tool/**
+
+**Please use the new developer portal to access documentation.**
+***
 
 This brief document serves as a documentation of the reference PowerAuth 2.0 Client - a simple utility connecting to the standard RESTful API. The utility simulates a mobile device on desktop - you can use it for simple integration testing.
 
