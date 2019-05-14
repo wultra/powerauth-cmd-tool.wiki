@@ -1,5 +1,5 @@
 ***
-**PowerAuth Command-Line Tool documentation has been moved to: https://developers.wultra.com/docs/current/powerauth-cmd-tool/**
+**PowerAuth Command-Line Tool documentation has been moved to: https://developers.wultra.com/docs/develop/powerauth-cmd-tool/**
 
 **Please use the new developer portal to access documentation.**
 ***
